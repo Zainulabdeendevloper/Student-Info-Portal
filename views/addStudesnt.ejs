@@ -1,0 +1,38 @@
+<%- include("includes/header.ejs") %>
+<link rel="stylesheet" href="/addStudent.css">
+</head>
+<body>
+
+        <a href="/all" class="back-btn">View All Students</a>
+
+    <header>
+        <h1>🎓 Student Info Portal - Add Student</h1>
+        <nav>
+           
+            <a href="/search">Search</a>
+        </nav>
+    </header>
+
+    <main>
+        <form action="/add-student" method="POST">
+            <input type="text" name="name" placeholder="Student Name" required>
+            <input type="number" name="id" placeholder="Student ID" required>
+            <input type="text" name="className" placeholder="Class (e.g., 10th-A)" required>
+            <input type="number" name="age" placeholder="Age" required>
+            <input type="text" name="subject" placeholder="Subject" required>
+            <input type="number" name="marks" placeholder="Marks" required>
+            <select name="status" required>
+                <option value="">--Select Status--</option>
+                <option value="Pass">Pass</option>
+                <option value="Fail">Fail</option>
+            </select>
+            <button type="submit">Add Student</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>© 2025 Student Info Portal | Made by Zain-ul-abdeen</p>
+    </footer>
+
+</body>
+</html>

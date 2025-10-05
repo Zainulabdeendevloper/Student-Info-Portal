@@ -1,0 +1,24 @@
+    <%- include("includes/header.ejs") %>
+<link rel="stylesheet" href="/studentDetails.css">
+
+</head>
+<body>
+     <header>
+    <h1>🎓 Student Details</h1>
+    <a href="/">BACK TO HOME </a>
+  </header>
+
+
+  <main>
+    <div class="student-card">
+      <h2><%= student.name %></h2>
+      <p><strong>ID:</strong> <%= student.id %></p>
+      <p><strong>Class:</strong> <%= student.class %></p>
+      <p><strong>Age:</strong> <%= student.age %></p>
+      <p><strong>Subject:</strong> <%= student.subject %></p>
+      <p><strong>Marks:</strong> <%= student.marks %></p>
+      <p><strong>Status:</strong> <%= student.status %></p>
+    </div>
+  </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<%- include("includes/header.ejs") %>
+<link rel="stylesheet" href="/Search.css">
+</head>
+<body>
+<div class="container">
+  <!-- 🏠 Back to Home Button (Top Left) -->
+  <a href="/" class="back-home">← Back to Home</a>
+
+  <h2>Search Student</h2>
+
+  <!-- 🔍 Search Form -->
+  <form action="/search" method="get" class="search-form">
+    <input type="text" name="q" placeholder="Search by name or ID" required>
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- 📋 Search Results -->
+  <% if (results.length === 0) { %>
+    <p style="text-align:center; font-size:1.1rem;">No students found for "<%= query %>".</p>
+  <% } else { %>
+    <ul class="student-list">
+      <% results.forEach(student => { %>
+        <li>
+          <div class="student-info">
+            <strong><%= student.name %></strong>
+            <span>ID: <%= student.id %></span>
+          </div>
+          <a href="/student/<%= student.id %>">View Details</a>
+        </li>
+      <% }) %>
+    </ul>
+  <% } %>
+</div>
+
+  
+</body>
+</html>

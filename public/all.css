@@ -1,0 +1,183 @@
+/* ===================== Reset & Base ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f0f4f8;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===================== Header ===================== */
+header {
+    background: #4e73df;
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* ===================== Back Button ===================== */
+.back-btn {
+    display: inline-block;
+    margin: 20px 10%;
+    padding: 10px 20px;
+    background: #ffd700;
+    color: #000;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.back-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+/* ===================== Main Section ===================== */
+main {
+    padding: 30px 10%;
+    min-height: 80vh;
+}
+
+/* ===================== Student Cards ===================== */
+.students {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.student-card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.student-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+.student-card h3 {
+    color: #4e73df;
+    margin-bottom: 10px;
+}
+
+.student-card p {
+    margin: 5px 0;
+}
+
+.student-card a.view-btn {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #1cc88a;
+    padding: 8px 15px;
+    border-radius: 8px;
+    transition: background 0.3s;
+}
+
+.student-card a.view-btn:hover {
+    background: #17a673;
+}
+
+/* ===================== Forms & Inputs (Add Student) ===================== */
+form {
+    max-width: 500px;
+    margin: 0 auto 40px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+}
+
+form input, form select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 1rem;
+}
+
+form input:focus, form select:focus {
+    border-color: #4e73df;
+}
+
+form button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #4e73df;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.2s;
+}
+
+form button:hover {
+    background: #3651a3;
+    transform: scale(1.02);
+}
+
+/* ===================== Footer ===================== */
+footer {
+    text-align: center;
+    padding: 20px 0;
+    background: #333;
+    color: white;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
+
+/* ===================== Responsive ===================== */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 1.7rem;
+    }
+
+    .students {
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+    }
+
+    .student-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .back-btn {
+        margin: 15px 5%;
+        padding: 8px 18px;
+    }
+
+    form {
+        padding: 20px;
+    }
+}

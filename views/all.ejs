@@ -1,0 +1,42 @@
+<%- include("includes/header.ejs") %>
+<link rel="stylesheet" href="/all.css">
+</head>
+
+<body>
+
+    <!-- Back to Add Student (Home) -->
+    <a href="/" class="back-btn">← Back to Add Student</a>
+
+    <header>
+        <h1>🎓 Student Info Portal</h1>
+        <nav>
+            <a href="/">Add Student</a>
+            <a href="/search">Search</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="students">
+            <% if (students.length === 0) { %>
+                <p>No students added yet.</p>
+            <% } else { %>
+                <% students.forEach(student => { %>
+                    <div class="student-card">
+                        <h3><%= student.name %></h3>
+                        <p><strong>Class:</strong> <%= student.class %></p>
+                        <p><strong>Subject:</strong> <%= student.subject %></p>
+                        <p><strong>Marks:</strong> <%= student.marks %></p>
+                        <p><strong>Status:</strong> <%= student.status %></p>
+                        <a href="/student/<%= student.id %>" class="view-btn">View Details</a>
+                    </div>
+                <% }); %>
+            <% } %>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Student Info Portal | Made by Zain-ul-abdeen</p>
+    </footer>
+
+</body>
+</html>

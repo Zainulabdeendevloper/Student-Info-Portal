@@ -1,0 +1,569 @@
+[
+  {
+    "id": 1,
+    "name": "Zain Bhutto",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "Science",
+    "marks": 85,
+    "status": "Pass"
+  },
+  {
+    "id": 2,
+    "name": "Ali Khan",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Math",
+    "marks": 72,
+    "status": "Pass"
+  },
+  {
+    "id": 3,
+    "name": "Sara Ahmed",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "English",
+    "marks": 38,
+    "status": "Fail"
+  },
+  {
+    "id": 4,
+    "name": "Hassan Raza",
+    "class": "8th-C",
+    "age": 13,
+    "subject": "Computer",
+    "marks": 91,
+    "status": "Pass"
+  },
+  {
+    "id": 5,
+    "name": "Fatima Noor",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Biology",
+    "marks": 66,
+    "status": "Pass"
+  },
+  {
+    "id": 6,
+    "name": "Abdullah Sheikh",
+    "class": "10th-B",
+    "age": 15,
+    "subject": "Physics",
+    "marks": 79,
+    "status": "Pass"
+  },
+  {
+    "id": 7,
+    "name": "Maryam Iqbal",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "Chemistry",
+    "marks": 55,
+    "status": "Pass"
+  },
+  {
+    "id": 8,
+    "name": "Bilal Qureshi",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Math",
+    "marks": 44,
+    "status": "Fail"
+  },
+  {
+    "id": 9,
+    "name": "Ayesha Tariq",
+    "class": "10th-C",
+    "age": 15,
+    "subject": "Science",
+    "marks": 90,
+    "status": "Pass"
+  },
+  {
+    "id": 10,
+    "name": "Usman Farooq",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "English",
+    "marks": 60,
+    "status": "Pass"
+  },
+  {
+    "id": 11,
+    "name": "Hamza Malik",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Biology",
+    "marks": 41,
+    "status": "Fail"
+  },
+  {
+    "id": 12,
+    "name": "Laiba Shah",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "Chemistry",
+    "marks": 88,
+    "status": "Pass"
+  },
+  {
+    "id": 13,
+    "name": "Ahmed Rafiq",
+    "class": "8th-B",
+    "age": 13,
+    "subject": "Science",
+    "marks": 73,
+    "status": "Pass"
+  },
+  {
+    "id": 14,
+    "name": "Eman Khalid",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "Computer",
+    "marks": 96,
+    "status": "Pass"
+  },
+  {
+    "id": 15,
+    "name": "Imran Siddiqui",
+    "class": "10th-A",
+    "age": 16,
+    "subject": "Math",
+    "marks": 58,
+    "status": "Pass"
+  },
+  {
+    "id": 16,
+    "name": "Noor Fatima",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "English",
+    "marks": 83,
+    "status": "Pass"
+  },
+  {
+    "id": 17,
+    "name": "Hina Raza",
+    "class": "8th-C",
+    "age": 13,
+    "subject": "Science",
+    "marks": 39,
+    "status": "Fail"
+  },
+  {
+    "id": 18,
+    "name": "Daniyal Mirza",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Physics",
+    "marks": 65,
+    "status": "Pass"
+  },
+  {
+    "id": 19,
+    "name": "Sana Ahmed",
+    "class": "10th-B",
+    "age": 15,
+    "subject": "Math",
+    "marks": 93,
+    "status": "Pass"
+  },
+  {
+    "id": 20,
+    "name": "Rafay Khan",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "Science",
+    "marks": 82,
+    "status": "Pass"
+  },
+  {
+    "id": 21,
+    "name": "Zoya Ali",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "Biology",
+    "marks": 46,
+    "status": "Fail"
+  },
+  {
+    "id": 22,
+    "name": "Taha Qureshi",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "Chemistry",
+    "marks": 70,
+    "status": "Pass"
+  },
+  {
+    "id": 23,
+    "name": "Mehak Iqbal",
+    "class": "8th-B",
+    "age": 13,
+    "subject": "English",
+    "marks": 64,
+    "status": "Pass"
+  },
+  {
+    "id": 24,
+    "name": "Yousuf Jatoi",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Math",
+    "marks": 81,
+    "status": "Pass"
+  },
+  {
+    "id": 25,
+    "name": "Rabia Khan",
+    "class": "10th-B",
+    "age": 15,
+    "subject": "Science",
+    "marks": 59,
+    "status": "Pass"
+  },
+  {
+    "id": 26,
+    "name": "Hassan Malik",
+    "class": "8th-C",
+    "age": 13,
+    "subject": "Biology",
+    "marks": 67,
+    "status": "Pass"
+  },
+  {
+    "id": 27,
+    "name": "Amina Rauf",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Chemistry",
+    "marks": 45,
+    "status": "Fail"
+  },
+  {
+    "id": 28,
+    "name": "Faizan Abbas",
+    "class": "10th-C",
+    "age": 15,
+    "subject": "Computer",
+    "marks": 89,
+    "status": "Pass"
+  },
+  {
+    "id": 29,
+    "name": "Iqra Fatima",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Physics",
+    "marks": 62,
+    "status": "Pass"
+  },
+  {
+    "id": 30,
+    "name": "Kamran Ali",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "Math",
+    "marks": 77,
+    "status": "Pass"
+  },
+  {
+    "id": 31,
+    "name": "Sadia Hussain",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "Science",
+    "marks": 53,
+    "status": "Pass"
+  },
+  {
+    "id": 32,
+    "name": "Junaid Shah",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "English",
+    "marks": 37,
+    "status": "Fail"
+  },
+  {
+    "id": 33,
+    "name": "Anaya Tariq",
+    "class": "8th-B",
+    "age": 13,
+    "subject": "Biology",
+    "marks": 94,
+    "status": "Pass"
+  },
+  {
+    "id": 34,
+    "name": "Rehan Ahmed",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Math",
+    "marks": 84,
+    "status": "Pass"
+  },
+  {
+    "id": 35,
+    "name": "Alishba Khan",
+    "class": "10th-C",
+    "age": 15,
+    "subject": "Science",
+    "marks": 78,
+    "status": "Pass"
+  },
+  {
+    "id": 36,
+    "name": "Adeel Rafiq",
+    "class": "8th-C",
+    "age": 13,
+    "subject": "Computer",
+    "marks": 56,
+    "status": "Pass"
+  },
+  {
+    "id": 37,
+    "name": "Hira Ansari",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Chemistry",
+    "marks": 92,
+    "status": "Pass"
+  },
+  {
+    "id": 38,
+    "name": "Furqan Malik",
+    "class": "10th-B",
+    "age": 15,
+    "subject": "Physics",
+    "marks": 47,
+    "status": "Fail"
+  },
+  {
+    "id": 39,
+    "name": "Nimra Raza",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "English",
+    "marks": 80,
+    "status": "Pass"
+  },
+  {
+    "id": 40,
+    "name": "Zeeshan Ali",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "Science",
+    "marks": 69,
+    "status": "Pass"
+  },
+  {
+    "id": 41,
+    "name": "Laiba Rehman",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "Biology",
+    "marks": 74,
+    "status": "Pass"
+  },
+  {
+    "id": 42,
+    "name": "Hammad Sheikh",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Math",
+    "marks": 50,
+    "status": "Pass"
+  },
+  {
+    "id": 43,
+    "name": "Mariam Aslam",
+    "class": "8th-C",
+    "age": 13,
+    "subject": "Science",
+    "marks": 63,
+    "status": "Pass"
+  },
+  {
+    "id": 44,
+    "name": "Omar Khan",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Computer",
+    "marks": 87,
+    "status": "Pass"
+  },
+  {
+    "id": 45,
+    "name": "Kiran Abbas",
+    "class": "10th-B",
+    "age": 15,
+    "subject": "Chemistry",
+    "marks": 95,
+    "status": "Pass"
+  },
+  {
+    "id": 46,
+    "name": "Naveed Iqbal",
+    "class": "8th-B",
+    "age": 13,
+    "subject": "Physics",
+    "marks": 61,
+    "status": "Pass"
+  },
+  {
+    "id": 47,
+    "name": "Rida Ali",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "English",
+    "marks": 58,
+    "status": "Pass"
+  },
+  {
+    "id": 48,
+    "name": "Shahzaib Mir",
+    "class": "10th-C",
+    "age": 15,
+    "subject": "Science",
+    "marks": 39,
+    "status": "Fail"
+  },
+  {
+    "id": 49,
+    "name": "Eman Yousuf",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Math",
+    "marks": 73,
+    "status": "Pass"
+  },
+  {
+    "id": 50,
+    "name": "Asad Jatoi",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "Computer",
+    "marks": 90,
+    "status": "Pass"
+  },
+  {
+    "id": 51,
+    "name": "Hafsa Tariq",
+    "class": "9th-A",
+    "age": 14,
+    "subject": "Biology",
+    "marks": 76,
+    "status": "Pass"
+  },
+  {
+    "id": 52,
+    "name": "Areesha Malik",
+    "class": "10th-A",
+    "age": 15,
+    "subject": "Math",
+    "marks": 88,
+    "status": "Pass"
+  },
+  {
+    "id": 53,
+    "name": "Raheel Ahmed",
+    "class": "8th-B",
+    "age": 13,
+    "subject": "Science",
+    "marks": 52,
+    "status": "Pass"
+  },
+  {
+    "id": 54,
+    "name": "Ibrahim Khan",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "Physics",
+    "marks": 42,
+    "status": "Fail"
+  },
+  {
+    "id": 55,
+    "name": "Mehwish Rafiq",
+    "class": "10th-B",
+    "age": 15,
+    "subject": "English",
+    "marks": 66,
+    "status": "Pass"
+  },
+  {
+    "id": 56,
+    "name": "Talha Aslam",
+    "class": "9th-B",
+    "age": 14,
+    "subject": "Math",
+    "marks": 60,
+    "status": "Pass"
+  },
+  {
+    "id": 57,
+    "name": "Fiza Noor",
+    "class": "8th-A",
+    "age": 13,
+    "subject": "Chemistry",
+    "marks": 49,
+    "status": "Fail"
+  },
+  {
+    "id": 58,
+    "name": "Adil Raza",
+    "class": "9th-C",
+    "age": 14,
+    "subject": "Science",
+    "marks": 68,
+    "status": "Pass"
+  },
+  {
+    "id": 59,
+    "name": "Hoorain Ahmed",
+    "class": "10th-C",
+    "age": 15,
+    "subject": "Computer",
+    "marks": 92,
+    "status": "Pass"
+  },
+  {
+    "id": 60,
+    "name": "Musa Iqbal",
+    "class": "8th-B",
+    "age": 13,
+    "subject": "Biology",
+    "marks": 75,
+    "status": "Pass"
+  },
+  {
+    "name": "zain-ul",
+    "id": "61",
+    "class": "10",
+    "age": "15",
+    "subject": "English",
+    "marks": "888",
+    "status": "Pass"
+  },
+  {
+    "name": "zain",
+    "id": "222",
+    "class": "10th",
+    "age": "17",
+    "subject": "urdu",
+    "marks": "10",
+    "status": "Fail"
+  },
+  {
+    "name": "ALi ",
+    "id": "555",
+    "class": "10th",
+    "age": "18",
+    "subject": "sindhi",
+    "marks": "33",
+    "status": "Fail"
+  }
+]

@@ -1,0 +1,160 @@
+/* 💎 General Page Styling */
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #141E30, #243B55);
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* 🧭 Container */
+.container {
+  width: 90%;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 16px;
+  padding: 30px;
+  margin-top: 80px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  animation: fadeIn 1s ease-in-out;
+  position: relative;
+}
+
+/* ✨ Title */
+.container h2 {
+  text-align: center;
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  color: #FFD369;
+}
+
+/* 🔍 Search Form */
+.search-form {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.search-form input {
+  width: 70%;
+  padding: 12px 18px;
+  border: none;
+  border-radius: 30px 0 0 30px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.search-form button {
+  background: #FFD369;
+  border: none;
+  color: #141E30;
+  padding: 12px 20px;
+  font-weight: bold;
+  border-radius: 0 30px 30px 0;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.search-form button:hover {
+  background: #FFB703;
+  transform: scale(1.05);
+}
+
+/* 👥 Student List */
+.student-list {
+  list-style: none;
+  padding: 0;
+}
+
+.student-list li {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin: 10px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+.student-list li:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-4px);
+}
+
+/* 🔹 Student Info (Name + ID Centered) */
+.student-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.student-info strong {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #FFD369;
+  margin-bottom: 6px;
+}
+
+.student-info span {
+  display: block;
+  text-align: center; /* center under name */
+  width: 100%;
+  color: #EAEAEA;
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+/* 🔗 View Details */
+.student-list a {
+  text-decoration: none;
+  background: #00ADB5;
+  color: white;
+  padding: 8px 14px;
+  border-radius: 20px;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.student-list a:hover {
+  background: #02C39A;
+}
+
+/* 🏠 Back to Home Button (Top Left) */
+.back-home {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(90deg, #00C9FF, #92FE9D);
+  padding: 8px 16px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 201, 255, 0.6);
+}
+
+.back-home:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 0 15px rgba(146, 254, 157, 0.9);
+}
+
+/* 🚀 Fade-in Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
